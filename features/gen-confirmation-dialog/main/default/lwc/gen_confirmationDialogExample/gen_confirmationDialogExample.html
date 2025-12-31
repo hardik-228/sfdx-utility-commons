@@ -1,0 +1,24 @@
+<template>
+    <lightning-card title="Confirmation Dialog Examples" icon-name="custom:custom19">
+        <div class="slds-p-around_medium">
+            <div class="slds-grid slds-gutters">
+                <div class="slds-col">
+                    <!-- Button for Simple Text Confirmation -->
+                    <lightning-button 
+                        variant="neutral" 
+                        label="Simple Confirmation" 
+                        onclick={handleSimpleConfirmation}>
+                    </lightning-button>
+                </div>
+                <div class="slds-col">
+                    <!-- Button for HTML Content Confirmation -->
+                    <lightning-button 
+                        variant="brand" 
+                        label="HTML Confirmation" 
+                        onclick={handleHtmlConfirmation}>
+                    </lightning-button>
+                </div>
+            </div>
+        </div>
+    </lightning-card>
+</template>

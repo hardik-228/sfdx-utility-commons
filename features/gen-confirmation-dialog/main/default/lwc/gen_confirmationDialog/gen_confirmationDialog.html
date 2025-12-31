@@ -1,0 +1,18 @@
+<template>
+    <lightning-modal-header label={heading}></lightning-modal-header>
+    <lightning-modal-body>
+        <lightning-formatted-rich-text value={content}></lightning-formatted-rich-text>
+    </lightning-modal-body>
+    <lightning-modal-footer>
+        <template for:each={buttonsWithVariant} for:item="btn">
+            <lightning-button 
+                class={btn.className}
+                key={btn.key} 
+                label={btn.label} 
+                variant={btn.variant} 
+                value={btn.label} 
+                onclick={handleClickButton}>
+            </lightning-button>
+        </template>
+    </lightning-modal-footer>
+</template>
